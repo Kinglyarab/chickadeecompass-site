@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.petrastudios.chickadeecompass.game",
+      "sha256_cert_fingerprints": [
+        "4C:D4:E1:FF:AE:19:57:52:95:93:8F:51:2A:92:2B:61:D5:EE:E4:C3:15:F6:03:A7:2E:A2:3F:4D:5D:E7:66:80",
+        "2D:AD:EF:E1:10:8B:71:98:F7:7F:B4:A2:D8:5D:C0:D8:13:26:ED:05:BC:98:99:D0:E9:4D:08:4C:2D:BB:57:C4",
+        "2E:98:BE:5B:07:4A:1C:A9:3F:8B:A3:D5:0E:94:E6:86:1D:C6:E9:45:59:BD:55:FC:D5:FB:F0:0E:D4:71:31:BC"
+      ]
+    }
+  }
+]
